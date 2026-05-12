@@ -58,8 +58,8 @@ By default agents use scripted/mocked LLM responses — no API key required.
 
 ## Status
 
-- [ ] 01_claude_agent_sdk
-- [ ] 02_langgraph
+- [x] 01_anthropic_sdk — clean run + indirect-injection (vulnerable + code-defended) + SECURITY.md
+- [x] 02_langgraph — same scenarios via `create_agent` + SECURITY.md comparing trust surface
 - [ ] 03_openai_agents
 - [ ] 04_crewai
 - [ ] 05_raw_loop
