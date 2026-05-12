@@ -1,0 +1,7 @@
+[project]
+name = "agent-security-lab"
+version = "0.1.0"
+description = "Building the same simple agent across multiple frameworks, then analyzing the security implications of each."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
